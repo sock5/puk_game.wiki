@@ -1,1 +1,1 @@
-Welcome to the puk_game wiki!
+[[ Welcome to the puk_game wiki! ]]
