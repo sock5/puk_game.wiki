@@ -1,6 +1,6 @@
 该消息用于房间内玩家间的聊天请求
 
-D_PlayerStatus 玩家状态 8007
+Q_Chat 桌内聊天 6021
 
 <pre>
 room_pfid               vuint         房间所属平台
