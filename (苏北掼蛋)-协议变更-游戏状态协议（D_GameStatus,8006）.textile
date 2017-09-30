@@ -13,9 +13,9 @@ tile_count_remaining    vuint         牌堆剩余麻将数
 game_state              vuint         游戏阶段
 timeout_total           vuint         当前阶段总共的等待毫秒数（只用于读秒）
 timeout_remaining       vuint         到下一个阶段的剩余毫秒数（只用于读秒，注意当前阶段可能会提前结束）
-round_tile              vuint         当前阶段参数（看下面的定义）                                 <-------------删除该字段
+round_tile              vuint         当前阶段参数（看下面的定义）                        <-------------删除该字段
 round_player_index      vuint         同上
-round_tiles             array         新的出牌数组                                                 <-------------新增加的出牌数组
-  tile_pos                vuint       手牌位置(1-28)                                               <-------------新增加的手牌位置
-  tile_value              vuint       手牌内容(0x11, 0x12...)                                      <-------------新增加的手牌内容
+round_tiles             array         新的出牌数组                                      <-------------新增加的出牌数组
+  tile_pos                vuint       手牌位置(1-28)                                    <-------------新增加的手牌位置
+  tile_value              vuint       手牌内容(0x11, 0x12...)                           <-------------新增加的手牌内容
 </pre>
